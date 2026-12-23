@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html manifest="wobkot.manifest">
 <head>
@@ -12,11 +13,13 @@ function DisplayCacheProgress(){window.msgs.innerHTML="Cache Installed Successfu
 window.applicationCache.addEventListener("progress",DLProgress,false);
 window.applicationCache.oncached=function(e){DisplayCacheProgress();};
 window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
-window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";};
+window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Browser ...";};
 </script>
 <h1>مركزالزعيم 07888721000</h1>
 <hr>
 <br>
 <h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Starting Cache Installation...</h1>
 <h1 style="margin-top: 43px;">
+</h1>
+</body>
 </html>
